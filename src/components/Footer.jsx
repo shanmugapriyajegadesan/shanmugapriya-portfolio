@@ -80,20 +80,20 @@ const Footer = () => {
                             </li>
                             <li>
                                 <i className="fas fa-phone"></i>
-                                <a href="tel:+919876543210">+91 98765 43210</a>
+                                <a href="tel:+916382267711">+91 63822 67711</a>
                             </li>
                             <li>
                                 <i className="fas fa-map-marker-alt"></i>
-                                <span>Tamil Nadu, India</span>
+                                <span>Sivakasi, Tamil Nadu, India</span>
                             </li>
                         </ul>
                     </div>
                 </div>
 
-                {/* Divider */}
+            
                 <div className="footer-divider"></div>
 
-                {/* Bottom row */}
+                
                 <div className="footer-bottom">
                     <p className="footer-copy">
                         © {new Date().getFullYear()} <span>M. Shanmugapriya</span>. All rights reserved.

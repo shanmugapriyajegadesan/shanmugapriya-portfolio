@@ -92,7 +92,7 @@ const Contact = () => {
                         </div>
                     </div>
 
-                    {/* Right: Form */}
+                    
                     <div className="contact-form-wrapper card">
                         <h3 className="form-title">Send a Message</h3>
                         <form className="contact-form" onSubmit={handleSubmit}>
